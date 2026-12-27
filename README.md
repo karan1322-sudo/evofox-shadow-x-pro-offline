@@ -1,7 +1,6 @@
 EvoFox Shadow X Pro — 100% Offline WebHID Configurator
 ======================================================
 
-First extract suite.zip file
 
 This package contains the exact official EvoFox Shadow X Pro web software
 patched to run 100% locally with zero internet dependency and instant loading.
