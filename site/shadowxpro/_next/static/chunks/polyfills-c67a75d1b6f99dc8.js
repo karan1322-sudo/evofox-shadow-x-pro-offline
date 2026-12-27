@@ -1,0 +1,1 @@
+/* Modern Chromium browsers do not require legacy polyfills. */
